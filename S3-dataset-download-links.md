@@ -35,15 +35,12 @@
 * [Chronic conditions PUF (SAS)](https://s3.amazonaws.com/health-datasets/chronic-conditions-PUFs/Chronic_Conditions_PUF_2010.sas)
 
 # NPDB Malpractice Claims
-* [Gen Doc (PDF)](https://s3.amazonaws.com/health-datasets/chronic-conditions-PUFs/2010_ChronicConditions_GenDoc.pdf)
-* [Chronic conditions PUF (CSV)](https://s3.amazonaws.com/health-datasets/chronic-conditions-PUFs/2010_Chronic_Conditions_PUF.csv)
-* [Chronic conditions PUF (XLS)](https://s3.amazonaws.com/health-datasets/chronic-conditions-PUFs/2010_Chronic_Conditions_PUF.xlsx)
-* [Chronic conditions PUF (SAS)](https://s3.amazonaws.com/health-datasets/chronic-conditions-PUFs/Chronic_Conditions_PUF_2010.sas)
-
-# Medicare Provider Utilization and Payment Data
 * [NPDB data (ASCII)](https://s3.amazonaws.com/health-datasets/NPDB-malpractice-claims/NPDB1504.DAT)
 * [NPDB Data (SPSS)](https://s3.amazonaws.com/health-datasets/NPDB-malpractice-claims/NPDB1504.POR)
 * [NPDB data README (ASCII)](https://s3.amazonaws.com/health-datasets/NPDB-malpractice-claims/Readme1504-DAT.pdf)
 * [NPDB data README (SPSS)](https://s3.amazonaws.com/health-datasets/NPDB-malpractice-claims/Readme1504-POR.pdf)
+
+# Medicare Provider Utilization and Payment Data
+
 
 # SPARCS
