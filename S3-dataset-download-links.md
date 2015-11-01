@@ -41,6 +41,13 @@
 * [NPDB data README (SPSS)](https://s3.amazonaws.com/health-datasets/NPDB-malpractice-claims/Readme1504-POR.pdf)
 
 # Medicare Provider Utilization and Payment Data
+## Raw data
+* [2013 data (tab-delimited)](https://s3.amazonaws.com/health-datasets/Medicare-provider-util-payment-data/tab-delimited/Medicare_Provider_Util_Payment_PUF_CY2013.txt)
+* [SAS Infile](https://s3.amazonaws.com/health-datasets/Medicare-provider-util-payment-data/tab-delimited/Medicare-Physician-and-Other-Supplier-PUF-SAS-Infile.sas)
 
+## Summary tables
+* [Medicare-National-HCPCS-Aggregate-CY2013 (XLS)](https://s3.amazonaws.com/health-datasets/Medicare-provider-util-payment-data/summary-tables/Medicare-National-HCPCS-Aggregate-CY2013.xlsx)
+* [Medicare-Physician-and-Other-Supplier-NPI-Aggregate-CY2013 (XLS)](https://s3.amazonaws.com/health-datasets/Medicare-provider-util-payment-data/summary-tables/Medicare-Physician-and-Other-Supplier-NPI-Aggregate-CY2013.xlsx)
+* [Medicare-State-HCPCS-Aggregate-CY2013 (XLS)](https://s3.amazonaws.com/health-datasets/Medicare-provider-util-payment-data/summary-tables/Medicare-State-HCPCS-Aggregate-CY2013.xlsx)
 
 # SPARCS
