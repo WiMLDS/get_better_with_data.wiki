@@ -19,6 +19,13 @@
 * [Reuters matched articles (CSV)](https://s3.amazonaws.com/health-datasets/Elhadad-dataset/w3phi-2015/reuters/all_reuters_matched_articles_filtered.csv)
 
 # Chronic Conditions PUFs
+## 2008
+* [Data dictionary (PDF)](https://s3.amazonaws.com/health-datasets/chronic-conditions-PUFs/2008_Chronic_Conditions_PUF_Data_Dictionary.pdf)
+* [Enrollment and User Rates (PDF)](https://s3.amazonaws.com/health-datasets/chronic-conditions-PUFs/2008_Enrollment_and_User_Rates.pdf)
+* [Gen Doc (PDF)](https://s3.amazonaws.com/health-datasets/chronic-conditions-PUFs/2008_Chronic_Conditions_PUF_GenDoc.pdf)
+* [Chronic conditions PUF (CSV)](https://s3.amazonaws.com/health-datasets/chronic-conditions-PUFs/2008_Chronic_Conditions_PUF.csv)
+* [Chronic conditions PUF (XLS)](https://s3.amazonaws.com/health-datasets/chronic-conditions-PUFs/2008_Chronic_Conditions_PUF.xlsx)
+* [Chronic conditions PUF (SAS)](https://s3.amazonaws.com/health-datasets/chronic-conditions-PUFs/Chronic_Conditions_PUF_2008.sas)
 ## 2010
 * [Data dictionary (PDF)](https://s3.amazonaws.com/health-datasets/chronic-conditions-PUFs/2010_ChronicConditions_DataDictionary.pdf)
 * [Gen Doc (PDF)](https://s3.amazonaws.com/health-datasets/chronic-conditions-PUFs/2010_ChronicConditions_GenDoc.pdf)
