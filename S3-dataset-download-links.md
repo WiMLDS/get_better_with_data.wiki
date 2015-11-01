@@ -51,3 +51,4 @@
 * [Medicare-State-HCPCS-Aggregate-CY2013 (XLS)](https://s3.amazonaws.com/health-datasets/Medicare-provider-util-payment-data/summary-tables/Medicare-State-HCPCS-Aggregate-CY2013.xlsx)
 
 # SPARCS
+* [Hospital Inpatient Discharges by Facility 2009 (CSV)](https://s3.amazonaws.com/health-datasets/SPARCS/Hospital_Inpatient_Discharges_by_Facility__SPARCS___Beginning_2009.csv)
