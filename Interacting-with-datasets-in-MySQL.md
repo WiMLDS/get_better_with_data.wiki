@@ -1,6 +1,6 @@
 Data has been loaded into a MySQL relational database for your consumption.  This is particularly useful for especially large datasets that can be hard to load into memory on your local machine or are slow to download from S3.
 
-## Accessing from the mysql CLI
+## Accessing from the MySQL CLI
 Log in:
 
     $ mysql -h health-db-internet.c6clocfz5zxy.us-east-1.rds.amazonaws.com -P3306 -u data_hacker -p
