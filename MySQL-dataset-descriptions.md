@@ -9,3 +9,10 @@ Table | #records
 general_payment_data|4055634
 ownership_payment_data|4983
 research_payment_data|240868
+
+## CMS_open_payments_2014
+Table | #records
+------|---------
+general_payment_data|
+ownership_payment_data|
+research_payment_data|
