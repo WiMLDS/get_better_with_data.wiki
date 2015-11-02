@@ -35,3 +35,43 @@ SHOW available databases:
     | performance_schema                             |
     +------------------------------------------------+
     12 rows in set (0.11 sec)
+
+Describe a table:
+
+    MySQL [CMS_open_payments_2013]> use CMS_open_payments_2013;
+    Database changed
+    MySQL [CMS_open_payments_2013]> desc ownership_payment_data;
+    +------------------------------------------------------------------+--------------+------+-----+---------+-------+
+    | Field                                                            | Type         | Null | Key | Default | Extra |
+    +------------------------------------------------------------------+--------------+------+-----+---------+-------+
+    | Physician_Profile_ID                                             | bigint(20)   | YES  |     | NULL    |       |
+    | Physician_First_Name                                             | varchar(255) | YES  |     | NULL    |       |
+    | Physician_Middle_Name                                            | varchar(255) | YES  |     | NULL    |       |
+    | Physician_Last_Name                                              | varchar(255) | YES  |     | NULL    |       |
+    | Physician_Name_Suffix                                            | varchar(255) | YES  |     | NULL    |       |
+    | Recipient_Primary_Business_Street_Address_Line1                  | varchar(255) | YES  |     | NULL    |       |
+    | Recipient_Primary_Business_Street_Address_Line2                  | varchar(255) | YES  |     | NULL    |       |
+    | Recipient_City                                                   | varchar(255) | YES  |     | NULL    |       |
+    | Recipient_State                                                  | varchar(255) | YES  |     | NULL    |       |
+    | Recipient_Zip_Code                                               | varchar(255) | YES  |     | NULL    |       |
+    | Recipient_Country                                                | varchar(255) | YES  |     | NULL    |       |
+    | Recipient_Province                                               | varchar(255) | YES  |     | NULL    |       |
+    | Recipient_Postal_Code                                            | bigint(20)   | YES  |     | NULL    |       |
+    | Physician_Primary_Type                                           | varchar(255) | YES  |     | NULL    |       |
+    | Physician_Specialty                                              | varchar(255) | YES  |     | NULL    |       |
+    | Record_ID                                                        | bigint(20)   | YES  |     | NULL    |       |
+    | Program_Year                                                     | bigint(20)   | YES  |     | NULL    |       |
+    | Total_Amount_Invested_USDollars                                  | double       | YES  |     | NULL    |       |
+    | Value_of_Interest                                                | double       | YES  |     | NULL    |       |
+    | Terms_of_Interest                                                | text         | YES  |     | NULL    |       |
+    | Submitting_Applicable_Manufacturer_or_Applicable_GPO_Name        | varchar(255) | YES  |     | NULL    |       |
+    | Applicable_Manufacturer_or_Applicable_GPO_Making_Payment_ID      | bigint(20)   | YES  |     | NULL    |       |
+    | Applicable_Manufacturer_or_Applicable_GPO_Making_Payment_Name    | varchar(255) | YES  |     | NULL    |       |
+    | Applicable_Manufacturer_or_Applicable_GPO_Making_Payment_State   | varchar(255) | YES  |     | NULL    |       |
+    | Applicable_Manufacturer_or_Applicable_GPO_Making_Payment_Country | varchar(255) | YES  |     | NULL    |       |
+    | Dispute_Status_for_Publication                                   | varchar(255) | YES  |     | NULL    |       |
+    | Interest_Held_by_Physician_or_an_Immediate_Family_Member         | varchar(255) | YES  |     | NULL    |       |
+    | Payment_Publication_Date                                         | varchar(255) | YES  |     | NULL    |       |
+    +------------------------------------------------------------------+--------------+------+-----+---------+-------+
+    28 rows in set (0.03 sec)
+
