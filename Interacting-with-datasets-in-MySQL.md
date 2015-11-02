@@ -2,6 +2,7 @@ Data has been loaded into a MySQL relational database for your consumption.  Thi
 
 ## Accessing from the mysql CLI
 Log in:
+
 ```$ mysql -h health-db-internet.c6clocfz5zxy.us-east-1.rds.amazonaws.com -P3306 -u data_hacker -p
 Enter password:
 Welcome to the MariaDB monitor.  Commands end with ; or \g.
