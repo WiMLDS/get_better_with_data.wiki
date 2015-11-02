@@ -14,3 +14,24 @@ Log in:
     Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
 
     MySQL [(none)]>
+
+SHOW available databases:
+
+    MySQL [(none)]> show databases;
+    +------------------------------------------------+
+    | Database                                       |
+    +------------------------------------------------+
+    | information_schema                             |
+    | CMS_open_payments_2013                         |
+    | CMS_open_payments_2014                         |
+    | Chronic_conditions_PUFs_2008                   |
+    | Chronic_conditions_PUFs_2010                   |
+    | Elhadad                                        |
+    | Medicare_provider_utilization_and_payment_data |
+    | NPDB_malpractice_claims                        |
+    | SPARCS                                         |
+    | innodb                                         |
+    | mysql                                          |
+    | performance_schema                             |
+    +------------------------------------------------+
+    12 rows in set (0.11 sec)
