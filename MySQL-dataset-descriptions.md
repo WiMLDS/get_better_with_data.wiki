@@ -14,5 +14,5 @@ research_payment_data|240868
 Table | #records
 ------|---------
 general_payment_data|
-ownership_payment_data|
-research_payment_data|
+ownership_payment_data|4785
+research_payment_data|585079
