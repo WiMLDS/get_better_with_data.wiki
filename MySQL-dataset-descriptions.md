@@ -16,3 +16,13 @@ Table | #records
 general_payment_data|
 ownership_payment_data|4785
 research_payment_data|585079
+
+## Chronic_conditions_PUFs_2008
+Table | #records
+------|---------
+chronic_conditions_PUF|21364
+
+## Chronic_conditions_PUFs_2010
+Table | #records
+------|---------
+chronic_conditions_PUF|22003
