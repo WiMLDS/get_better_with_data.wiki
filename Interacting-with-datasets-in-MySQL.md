@@ -75,3 +75,16 @@ Describe a table:
     +------------------------------------------------------------------+--------------+------+-----+---------+-------+
     28 rows in set (0.03 sec)
 
+Run a query:
+
+    MySQL [CMS_open_payments_2013]> select Physician_Profile_ID, Value_of_Interest FROM ownership_payment_data WHERE Value_of_Interest > 1000000 ORDER BY Value_of_Interest DESC LIMIT 5;
+    +----------------------+-------------------+
+    | Physician_Profile_ID | Value_of_Interest |
+    +----------------------+-------------------+
+    |               240414 |      158911292.87 |
+    |              1315076 |      127454475.84 |
+    |                75460 |          41580000 |
+    |                34470 |          41040000 |
+    |              1210535 |       24708809.59 |
+    +----------------------+-------------------+
+    5 rows in set (0.07 sec)
