@@ -31,6 +31,15 @@ Describe a table:
 
     MySQL [CMS_open_payments_2013]> use CMS_open_payments_2013;
     Database changed
+    MySQL [CMS_open_payments_2013]> show tables;
+    +----------------------------------+
+    | Tables_in_CMS_open_payments_2013 |
+    +----------------------------------+
+    | general_payment_data             |
+    | ownership_payment_data           |
+    | research_payment_data            |
+    +----------------------------------+
+    3 rows in set (0.32 sec)
     MySQL [CMS_open_payments_2013]> desc ownership_payment_data;
     +------------------------------------------------------------------+--------------+------+-----+---------+-------+
     | Field                                                            | Type         | Null | Key | Default | Extra |
