@@ -13,7 +13,7 @@ research_payment_data|240,868
 ## CMS_open_payments_2014
 Table | #records
 ------|---------
-general_payment_data|
+general_payment_data|10,818,054
 ownership_payment_data|4,785
 research_payment_data|585,079
 
