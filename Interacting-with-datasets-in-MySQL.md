@@ -105,3 +105,14 @@ Running the script:
     Columns:  ('Covered Recipient Physician', None, None, 200910L, 'JOHN', 'H', 'BABSON', None, '2600 E 18TH ST', None, 'CHEYENNE', 'WY', '82001', 'United States', None, None, 'Medical Doctor', 'Allopathic & Osteopathic Physicians/ Family Medicine', 'WY', None, None, None, None, 'Forest Laboratories, Inc.', 100000005529L, 'FOREST PHARMACEUTICALS, INC.', 'NJ', 'United States', 11.89, '12/06/2013', 1L, 'In-kind items and services', 'Food and Beverage', None, None, None, 'No', 'No Third Party Payment', None, 'No', None, None, 'No', 100251992L, 'No', 'Covered', 'LINZESS', None, None, None, None, '0456120130', None, None, None, None, None, None, None, None, None, 2013L, '06/30/2015')
 
     Number of records: 2333
+
+## Accessing with Pandas
+
+An example script can be found [here](https://github.com/WiMLDS/get_better_with_data/blob/master/examples/pandas_example.py).
+
+Running the script:
+
+    $ python pandas_example.py
+    starting call to sql
+
+    finished processing ask
