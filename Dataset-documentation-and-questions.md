@@ -58,27 +58,27 @@ Each cell is a record  defined by all combinations of age category, gender, vari
 	- AVE_CA_VST_PB_LT_12
 	- AVE_OP_VST_PB_LT_12
 ####Part B: equal to 12 months
-	BENE_COUNT_PB_EQ_12
-	AVE_PB_PAY_PB_EQ_12
-	AVE_CA_PAY_PB_EQ_12
-	AVE_OP_PAY_PB_EQ_12
-	AVE_OTH_PAY_PB_EQ_12
-	AVE_CA_VST_PB_EQ_12
-	AVE_OP_VST_PB_EQ_12
-Part C:
-	BENE_COUNT_PC_LT_12
-	AVE_MO_EN_PC_LT_12
-	BENE_COUNT_PC_EQ_12
-Part D:
-	BENE_COUNT_PD_LT_12
-	AVE_MO_EN_PD_LT_12
-	AVE_PDE_CST_PD_LT_12
-	AVE_PDE_PD_LT_12
-	BENE_COUNT_PD_EQ_12
-	AVE_PDE_CST_PD_EQ_12
-	AVE_PDE_PD_EQ_12
+	- BENE_COUNT_PB_EQ_12
+	- AVE_PB_PAY_PB_EQ_12
+	- AVE_CA_PAY_PB_EQ_12
+	- AVE_OP_PAY_PB_EQ_12
+	- AVE_OTH_PAY_PB_EQ_12
+	- AVE_CA_VST_PB_EQ_12
+	- AVE_OP_VST_PB_EQ_12
+####Part C:
+	- BENE_COUNT_PC_LT_12
+	- AVE_MO_EN_PC_LT_12
+	- BENE_COUNT_PC_EQ_12
+####Part D:
+	- BENE_COUNT_PD_LT_12
+	- AVE_MO_EN_PD_LT_12
+	- AVE_PDE_CST_PD_LT_12
+	- AVE_PDE_PD_LT_12
+	- BENE_COUNT_PD_EQ_12
+	- AVE_PDE_CST_PD_EQ_12
+	- AVE_PDE_PD_EQ_12
 
-Useful read about how the data can be used: https://www.cms.gov/mmrr/Downloads/MMRR2013_003_02_b02.pdf
+Useful read about how the data can be used: `https://www.cms.gov/mmrr/Downloads/MMRR2013_003_02_b02.pdf`
 
 
 
