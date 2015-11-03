@@ -26,3 +26,9 @@ chronic_conditions_PUF|21364
 Table | #records
 ------|---------
 chronic_conditions_PUF|22003
+
+## SPARCS
+Table | #records
+------|---------
+hospital_inpatient_discharges_de_identified_2012|2529422
+hospital_inpatient_discharges_de_identified_2013|2418874
