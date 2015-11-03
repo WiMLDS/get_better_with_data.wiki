@@ -53,11 +53,6 @@ The columns are the same as (1) and (2) except that the first column corresponds
 They built citation features: journal name, institution of first author, extract words (uni and bi-grams) from titles, abstracts and MeSH terms. At the end they had 14,614 features. Then they used a L2 regularized regression to predict the newsworthiness.
 
 
-### Idea:
-You need to find important words from the abstract and the MeSH terms to have features to build your prediction model.
-Look at what are the diseases in the top (50-100) features in the prediction. Try to link these diseases that have a good coverage in the media to the healthcare cost. The articles are from 09.2012-now? so maybe look at the results from different time periods.
-
-
 # [Chronic Conditions](https://docs.google.com/document/d/1P9lTe1hYGjt8FsA43aHbaSqgurlHwbbs9fVHOnmvXyg/edit)
 
 Each cell is a record  defined by all combinations of age category, gender, various chronic conditions, and dual-eligibility status (eligible for both Medicare and Medicaid) of the beneficiaries.
@@ -143,14 +138,6 @@ Different parts of Medicare cover different services. Original Medicare, made up
 2. Part B (Medical Insurance) covers most medically necessary doctors’ services, preventive care, durable medical equipment, hospital outpatient services, laboratory tests, x-rays, mental health care, and some home health and ambulance services. You pay a monthly premium for this coverage.
 3. Part C is the part of Medicare policy that allows private health insurance companies to provide Medicare benefits. 
 4. Part D provides prescription drug coverage and is provided only through private insurance.
-
-###Questions for modeling:
-1. What predicts average payment?
-2. Which are the most costly chronic conditions, in terms of total dollar amount (avg payment * bene count) and aggregated by chronic condition?
-3. Are there any conditions and age group combinations that are expensive to treat?
-4. How do Part A and B differ?
-5. How do Part A and B interact?
-6. How much did payments increase from 2008 to 2010?
 
 Notes: payments distribution is very skewed (90% of cost comes from 1% of patients). Consider taking logs.
 
