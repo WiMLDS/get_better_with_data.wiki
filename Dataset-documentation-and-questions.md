@@ -5,12 +5,4 @@ Please visit the links below to learn more about the datasets:
 3. [Chronic Conditions](https://github.com/WiMLDS/get_better_with_data/wiki/Chronic-Conditions)  
 4. [SPARCS](https://github.com/WiMLDS/get_better_with_data/wiki/SPARCS)
 5. [NPDB Malpractice Claims](https://github.com/WiMLDS/get_better_with_data/wiki/Enigma-Malpractice-Data)
-
-
-
-***
-# [Medicare Provider Utilization and Payment Data](https://docs.google.com/document/d/193TXNFdlE0UHEL3wB01jBGCSOHmIOU5bdfKe1VUv294/edit)
-
-
-
-***
+6. [Medicare Provider Utilization and Payment Data](https://docs.google.com/document/d/193TXNFdlE0UHEL3wB01jBGCSOHmIOU5bdfKe1VUv294/edit)
