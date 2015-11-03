@@ -10,11 +10,11 @@ Each cell is a record  defined by all combinations of age category, gender, vari
 3.6 MB, 22003 rows, 55 columns - see data dictionary
 
 ## COLUMNS
-Profile features:
+###Profile features:
 BENE_SEX_IDENT_CD: 1 or 2
 BENE_AGE_CAT_CD: 6 groups
 
-Conditions:
+###Conditions:
 CC_ALZHDMTA
 CC_CANCER
 CC_CHF
@@ -30,8 +30,8 @@ CC_2_OR_MORE
 
 DUAL_STUS
 
-Claims variables (in the form of counts and averages):
-Part A: less than 12 months
+###Claims variables (in the form of counts and averages):
+####Part A: less than 12 months
 BENE_COUNT_PA_LT_12
 AVE_MO_EN_PA_LT_12
 AVE_PA_PAY_PA_LT_12
