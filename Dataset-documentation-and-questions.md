@@ -78,7 +78,7 @@ Each cell is a record  defined by all combinations of age category, gender, vari
 	- AVE_PDE_CST_PD_EQ_12
 	- AVE_PDE_PD_EQ_12
 
-Useful read about how the data can be used: `https://www.cms.gov/mmrr/Downloads/MMRR2013_003_02_b02.pdf`
+Here is a [useful read about how the data can be used](https://www.cms.gov/mmrr/Downloads/MMRR2013_003_02_b02.pdf).
 
 
 
