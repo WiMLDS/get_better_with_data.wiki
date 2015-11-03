@@ -116,3 +116,24 @@ Running the script:
     starting call to sql
 
     finished processing ask
+
+## Accessing with R
+
+An example script can be found [here](https://github.com/WiMLDS/get_better_with_data/blob/master/examples/r_mysql_example.R).
+
+Running the script:
+
+    $ r
+    ...
+    > source("r_mysql_example.R")
+    Loading required package: DBI
+    > head(result)
+      Recipient_State avg(d.Total_Amount_of_Payment_USDollars)
+    1              AE                                 96.20500
+    2              AK                                 23.75760
+    3              AL                                 48.47898
+    4              AR                                277.37596
+    5              AZ                                131.19013
+    6              CA                                284.60446
+
+    finished processing ask
