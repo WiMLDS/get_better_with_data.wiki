@@ -208,8 +208,10 @@ The columns of both data sets are for the discrete variables:
 - Abortion_Edit_Indicator
 - Emergency_Department_Indicator
 
-CCS= Clinical Classification
-APR_DRG= All Patient Refined Diagnosis Related Groups 
+CCS= Clinical Classification.
+
+APR_DRG= All Patient Refined Diagnosis Related Groups.
+
 APR_MDC=All Patient Refined Major Diagnostics Category is set based on the submitted revenue codes. If the record contained an Emergency Department revenue code of 045X, the indicator is set to "Y", otherwise it will be "N".
 
 The columns of both data sets are for the continuous variables:
