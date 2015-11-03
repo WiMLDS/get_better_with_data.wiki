@@ -1,4 +1,4 @@
-This is a sample of malpractice claims from the National Healthcare Practitioner Data Bank.
+This is a sample of malpractice claims from the [National Healthcare Practitioner Data Bank](https://docs.google.com/document/d/1pAV55bTaACC5UwQVYliooYyQ5E8VOfEG4lmGAfL6hfg/edit).
 There is information about payment amounts and the specific malpractice reason - cause for lawsuit, outcome of lawsuit, payment amount, as well as consequences of the malpractice in question (ex. death). 
 There is also geolocation data at the city (which seems sparse) and state level. 
 Furthermore, there is practitioner licence field - was it a dentist, RN, etc. 
