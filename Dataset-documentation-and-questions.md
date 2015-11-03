@@ -40,6 +40,7 @@ Each cell is a record  defined by all combinations of age category, gender, vari
 - AVE_OTH_PAY_PA_LT_12
 - AVE_IP_ADM_PA_LT_12
 - AVE_SNF_DAYS_PA_LT_12
+
 ####Part A: equal to 12 months
 	- BENE_COUNT_PA_EQ_12
 	- AVE_PA_PAY_PA_EQ_12
