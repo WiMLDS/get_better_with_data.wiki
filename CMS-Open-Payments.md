@@ -1,5 +1,3 @@
-# [CMS Open Payments Data](https://docs.google.com/document/d/1LcFRMuo1JFl--kkQ56W1TuayqOAuPwqJoZUIzULu1F0/edit)
-
 Information reported by manufactures and group purchasing organizations (GPOs, see here and here) about payments to physicians and teaching hospitals. Useful links:
 - [natures of payments](https://www.cms.gov/OpenPayments/About/Natures-of-Payment.html)
 - [glossary and acronyms](https://www.cms.gov/OpenPayments/About/Glossary-and-Acronyms.html)
@@ -316,3 +314,5 @@ keys: Record_ID, Applicable_Manufacturer_or_Applicable_GPO_Making_Payment_ID
 - ClinicalTrials_Gov_Identifier
 - Research_Information_Link
 - Context_of_Research
+
+[Return to the main dataset documentation page](https://github.com/WiMLDS/get_better_with_data/wiki/Dataset-documentation-and-questions)
