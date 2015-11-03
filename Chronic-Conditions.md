@@ -89,3 +89,5 @@ Different parts of Medicare cover different services. Original Medicare, made up
 4. Part D provides prescription drug coverage and is provided only through private insurance.
 
 Notes: payments distribution is very skewed (90% of cost comes from 1% of patients). Consider taking logs.
+
+[Return to the main dataset documentation page](https://github.com/WiMLDS/get_better_with_data/wiki/Dataset-documentation-and-questions)
