@@ -6,8 +6,8 @@
 
 # [Elhadad](https://docs.google.com/document/d/1YhtGam0k6NGmo1KyrxBY4wOXRAmvJv7HQgVxYUf8rB4/edit)
 
-## [Data Source](https://github.com/bwallace/w3phi-2015)
-The goal was to predict when an article is newsworthy. To do that they built two datasets:
+## Data
+The goal was to predict when an article is newsworthy. To do that [they built two datasets](https://github.com/bwallace/w3phi-2015):
 
 1. Articles from a diverse range of biomedical and health journal and kept the articles that were considered newsworthy because they were covered by Reuters. (1,431 rows)
 2. Articles from JAMA journals and kept the one that were they were given press release by the journal editors. (1,007 rows)
