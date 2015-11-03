@@ -164,10 +164,13 @@ Hospital inpatient discharges 2012-2013: [datasets](https://health.data.ny.gov/e
 When you open the dataset on the website you can access the definitions of each variables directly.
 
 More information about the Clinical Classification Software (CCS) may be found [here](http://www.hcup-us.ahrq.gov/toolssoftware/ccs/ccs.jsp).
+
 All Patient Refined Diagnosis Related Groups and Major Diagnostics Category (APR-DRG and APR-MDC) information are [here](http://www.health.ny.gov/statistics/sparcs/sysdoc/appy.htm).
+
 The Emergency Department Indicator is set based on the submitted revenue codes. If the record contained an emergency department revenue code of 045X, the indicator is set to Y, otherwise it will be N.
 
 SPARCS 2012 (Hospital_Inpatient_Discharges__SPARCS_De-Identified___2012.csv): 2,529,422 rows and 38 columns 963.3 Mo.
+
 SPARCS 2013 (Hospital_Inpatient_Discharges__SPARCS_De-Identified___2013.csv): 2,418,874 rows and 38 columns 913.5 Mo.
 
 The columns of both data sets are for the discrete variables:
