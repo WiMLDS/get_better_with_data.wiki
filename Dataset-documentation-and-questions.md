@@ -173,7 +173,7 @@ SPARCS 2012 (Hospital_Inpatient_Discharges__SPARCS_De-Identified___2012.csv): 2,
 
 SPARCS 2013 (Hospital_Inpatient_Discharges__SPARCS_De-Identified___2013.csv): 2,418,874 rows and 38 columns 913.5 Mo.
 
-The columns of both data sets are for the discrete variables:
+### Columns of Discrete Variables
 
 - Health_Service_Area
 - Hospital_County
@@ -217,7 +217,7 @@ APR_DRG= All Patient Refined Diagnosis Related Groups.
 
 APR_MDC=All Patient Refined Major Diagnostics Category is set based on the submitted revenue codes. If the record contained an Emergency Department revenue code of 045X, the indicator is set to "Y", otherwise it will be "N".
 
-The columns of both data sets are for the continuous variables:
+### Columns of Continuous Variables
 - Length_of_Stay
 - Birth_Weight
 - Total_Charges
