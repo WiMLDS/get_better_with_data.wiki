@@ -49,3 +49,5 @@ The columns are the same as (1) and (2) except that the first column corresponds
 ### [What they did in the paper](http://people.dbmi.columbia.edu/noemie/papers/15w3phi.pdf)
 
 They built citation features: journal name, institution of first author, extract words (uni and bi-grams) from titles, abstracts and MeSH terms. At the end they had 14,614 features. Then they used a L2 regularized regression to predict the newsworthiness.
+
+[Return to the main dataset documentation page](https://github.com/WiMLDS/get_better_with_data/wiki/Dataset-documentation-and-questions)
