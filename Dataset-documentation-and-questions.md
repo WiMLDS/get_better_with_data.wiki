@@ -3,10 +3,10 @@ CMS Open Payments
 # [CMS Open Payments](https://docs.google.com/document/d/1LcFRMuo1JFl--kkQ56W1TuayqOAuPwqJoZUIzULu1F0/edit)
 
 Information reported by manufactures and group purchasing organizations (GPOs, see here and here) about payments to physicians and teaching hospitals. Useful links:
-- [natures of payments]()
-- [glossary and acronyms]()
-- [see also resources and FAQs]()
-- [video about the 2014 program overview]()
+- [natures of payments](https://www.cms.gov/OpenPayments/About/Natures-of-Payment.html)
+- [glossary and acronyms](https://www.cms.gov/OpenPayments/About/Glossary-and-Acronyms.html)
+- see also [resources](https://www.cms.gov/OpenPayments/About/Resources.html) and [FAQs](https://questions.cms.gov/faq.php?id=5005&rtopic=2017)
+- [video about the 2014 program overview](https://www.youtube.com/watch?v=231D8290j1I&feature=youtu.be)
 
 1. OP_DTL_OWNRSHP_PGYR2014_P06302015.csv - value of ownership and investment interest of physician in Manu/GPO
 2. OP_DTL_GNRL_PGYR2014_P06302015.csv - general payments
