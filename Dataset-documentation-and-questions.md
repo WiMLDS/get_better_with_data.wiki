@@ -1,4 +1,8 @@
+
+
 [CMS Open Payments](https://docs.google.com/document/d/1LcFRMuo1JFl--kkQ56W1TuayqOAuPwqJoZUIzULu1F0/edit)
+
+***
 
 # [Elhadad](https://docs.google.com/document/d/1YhtGam0k6NGmo1KyrxBY4wOXRAmvJv7HQgVxYUf8rB4/edit)
 
@@ -52,6 +56,7 @@ The columns are the same as (1) and (2) except that the first column corresponds
 
 They built citation features: journal name, institution of first author, extract words (uni and bi-grams) from titles, abstracts and MeSH terms. At the end they had 14,614 features. Then they used a L2 regularized regression to predict the newsworthiness.
 
+***
 
 # [Chronic Conditions](https://docs.google.com/document/d/1P9lTe1hYGjt8FsA43aHbaSqgurlHwbbs9fVHOnmvXyg/edit)
 
@@ -141,9 +146,12 @@ Different parts of Medicare cover different services. Original Medicare, made up
 
 Notes: payments distribution is very skewed (90% of cost comes from 1% of patients). Consider taking logs.
 
+***
 
 [NPDB Malpractice Claims](https://docs.google.com/document/d/1pAV55bTaACC5UwQVYliooYyQ5E8VOfEG4lmGAfL6hfg/edit)
 
+***
 [Medicare Provider Utilization and Payment Data](https://docs.google.com/document/d/193TXNFdlE0UHEL3wB01jBGCSOHmIOU5bdfKe1VUv294/edit)
 
+***
 [SPARCS](https://drive.google.com/drive/u/1/folders/0BxNZS3I0vdhHUzVQU2F1MEhORms)
