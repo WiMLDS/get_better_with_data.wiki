@@ -125,6 +125,7 @@ Running the script:
 
     $ r
     ...
+
     > source("r_mysql_example.R")
     Loading required package: DBI
     > head(result)
@@ -135,5 +136,3 @@ Running the script:
     4              AR                                277.37596
     5              AZ                                131.19013
     6              CA                                284.60446
-
-    finished processing ask
