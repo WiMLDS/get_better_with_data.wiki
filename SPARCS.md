@@ -61,3 +61,5 @@ APR_MDC=All Patient Refined Major Diagnostics Category is set based on the submi
 - Length_of_Stay
 - Birth_Weight
 - Total_Charges
+
+[Return to the main dataset documentation page](https://github.com/WiMLDS/get_better_with_data/wiki/Dataset-documentation-and-questions)
