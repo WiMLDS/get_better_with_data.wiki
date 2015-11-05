@@ -16,12 +16,12 @@ Note: one physician can bill under another and outliers may be misleading; take 
 10. How do Medicare Part A and B differ? ([Chronic Conditions](https://github.com/WiMLDS/get_better_with_data/wiki/Chronic-Conditions))
 11. How do Medicare Part A and B interact? ([Chronic Conditions](https://github.com/WiMLDS/get_better_with_data/wiki/Chronic-Conditions))
 12. How much did Medicare payments increase from 2008 to 2010? ([Chronic Conditions](https://github.com/WiMLDS/get_better_with_data/wiki/Chronic-Conditions))
-13. Which county have the highest total charges? ([SPARCS](https://github.com/WiMLDS/get_better_with_data/wiki/SPARCS))
-14. Which illness (compared to chronic condition) is the most expensive? ([SPARCS](https://github.com/WiMLDS/get_better_with_data/wiki/SPARCS))
+13. Which county has the highest total cost for hospital inpatient stays? ([SPARCS](https://github.com/WiMLDS/get_better_with_data/wiki/SPARCS))
+14. Which illness is the most expensive? What about chronic conditions? ([SPARCS](https://github.com/WiMLDS/get_better_with_data/wiki/SPARCS))
 15. Which procedure is the most expensive? ([SPARCS](https://github.com/WiMLDS/get_better_with_data/wiki/SPARCS))
-16. Are there any conditions and age group combinations that are expensive to treat? ([SPARCS](https://github.com/WiMLDS/get_better_with_data/wiki/SPARCS))
-17. Did the total charges differ from 2012 to 2013? More, less, different results for different illness? ([SPARCS](https://github.com/WiMLDS/get_better_with_data/wiki/SPARCS))
-18. Is the risk of mortality linked to the total charges? ([SPARCS](https://github.com/WiMLDS/get_better_with_data/wiki/SPARCS))
+16. What conditions and age group combinations are most expensive to treat? ([SPARCS](https://github.com/WiMLDS/get_better_with_data/wiki/SPARCS))
+17. Did the total hospital inpatient charges change from 2012 to 2013? Do the results depend on the type of illness? ([SPARCS](https://github.com/WiMLDS/get_better_with_data/wiki/SPARCS))
+18. Is the risk of mortality linked to the total cost? ([SPARCS](https://github.com/WiMLDS/get_better_with_data/wiki/SPARCS))
 19. Is the source of payment linked to the length of stay? ([SPARCS](https://github.com/WiMLDS/get_better_with_data/wiki/SPARCS))
 
 # Model the Mess
