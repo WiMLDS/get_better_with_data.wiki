@@ -13,10 +13,16 @@ Note: one physician can bill under another and outliers may be misleading; take 
 7. What is the dollar amount of payments made through third parties? Are any physicians/hospitals more likely to pay through 3rd parties than others? ([CMS Open Payments](https://github.com/WiMLDS/get_better_with_data/wiki/CMS-Open-Payments))
 8. Which are the most costly chronic conditions, in terms of total dollar amount (avg payment x bene count) and aggregated by chronic condition? ([Chronic Conditions](https://github.com/WiMLDS/get_better_with_data/wiki/Chronic-Conditions))
 9. Are there any conditions and age group combinations that are expensive to treat? ([Chronic Conditions](https://github.com/WiMLDS/get_better_with_data/wiki/Chronic-Conditions))
-10. How do Part A and B differ? ([Chronic Conditions](https://github.com/WiMLDS/get_better_with_data/wiki/Chronic-Conditions))
-11. How do Part A and B interact? ([Chronic Conditions](https://github.com/WiMLDS/get_better_with_data/wiki/Chronic-Conditions))
-12. How much did payments increase from 2008 to 2010? ([Chronic Conditions](https://github.com/WiMLDS/get_better_with_data/wiki/Chronic-Conditions))
-
+10. How do Medicare Part A and B differ? ([Chronic Conditions](https://github.com/WiMLDS/get_better_with_data/wiki/Chronic-Conditions))
+11. How do Medicare Part A and B interact? ([Chronic Conditions](https://github.com/WiMLDS/get_better_with_data/wiki/Chronic-Conditions))
+12. How much did Medicare payments increase from 2008 to 2010? ([Chronic Conditions](https://github.com/WiMLDS/get_better_with_data/wiki/Chronic-Conditions))
+13. Which county have the highest total charges? ([SPARCS](https://github.com/WiMLDS/get_better_with_data/wiki/SPARCS))
+14. Which illness (compared to chronic condition) is the most expensive? ([SPARCS](https://github.com/WiMLDS/get_better_with_data/wiki/SPARCS))
+15. Which procedure is the most expensive? ([SPARCS](https://github.com/WiMLDS/get_better_with_data/wiki/SPARCS))
+16. Are there any conditions and age group combinations that are expensive to treat? ([SPARCS](https://github.com/WiMLDS/get_better_with_data/wiki/SPARCS))
+17. Did the total charges differ from 2012 to 2013? More, less, different results for different illness? ([SPARCS](https://github.com/WiMLDS/get_better_with_data/wiki/SPARCS))
+18. Is the risk of mortality linked to the total charges? ([SPARCS](https://github.com/WiMLDS/get_better_with_data/wiki/SPARCS))
+19. Is the source of payment linked to the length of stay? ([SPARCS](https://github.com/WiMLDS/get_better_with_data/wiki/SPARCS))
 
 # Model the Mess
 1. What diseases have good media coverage and why? Find important words from the abstract and use the MeSH terms as features to build a prediction model of newsworthiness. Try to link diseases that have a good coverage in the media (e.g., in the top 50-100 most predictive features) to the healthcare cost. The article considers articles from September 2012 to present, so you could look at the results from a different time period(s) and compare. Are there trends with time? ([Elhadad](https://github.com/WiMLDS/get_better_with_data/wiki/Elhadad))
