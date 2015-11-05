@@ -3,7 +3,7 @@ Below are questions that the organizers found interesting. Please use these samp
 In parenthesis, we've provided a link to a suggested dataset that you can use to answer the question. You may also wish to consider other datasets for another perspective or complementary information. For example, you may be able to join two datasets about doctors on their National Provider Identifier (NPI).
 
 # Describe the Disorder and Model the Mess
-1. Which companies made the most payments? 
+1. Which companies made the most payments? ([CMS Open Payments](https://github.com/WiMLDS/get_better_with_data/wiki/CMS-Open-Payments))
 2. Which physicians received the most and why? Payment outliers? What is driving the payments? Note: one physician can bill under another and outliers may be misleading; take a look at middle of distribution in addition to outliers
 3. Which states received the most? 
 4. Total amount paid by type of physician. 
