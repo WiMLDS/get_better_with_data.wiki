@@ -1,4 +1,4 @@
-Below are questions that the organizers found interesting. Please use these samples as inspiration for the question(s) you want to explore!
+Below are questions that the organizers found interesting. Please use these samples as inspiration for the question(s) you want to explore! We've separated the questions by track, but don't let that cramp your creativity!
 
 In parenthesis, we've provided a link to a suggested dataset that you can use to answer the question. You may also wish to consider other datasets for another perspective or complementary information. For example, you may be able to join two datasets about doctors on their National Provider Identifier (NPI).
 
@@ -23,10 +23,18 @@ Note: one physician can bill under another and outliers may be misleading; take 
 17. Did the total hospital inpatient charges change from 2012 to 2013? Do the results depend on the type of illness? ([SPARCS](https://github.com/WiMLDS/get_better_with_data/wiki/SPARCS))
 18. Is the risk of mortality linked to the total cost? ([SPARCS](https://github.com/WiMLDS/get_better_with_data/wiki/SPARCS))
 19. Is the source of payment linked to the length of stay? ([SPARCS](https://github.com/WiMLDS/get_better_with_data/wiki/SPARCS))
+20. Is there a correlation between malpractice claims and cost? ([Malpractice Data](https://github.com/WiMLDS/get_better_with_data/wiki/National-Healthcare-Practitioner-Malpractice-Data))
+21. Do malpractice claims cause an increase in cost? Try analyzing the cost of healthcare at a geographic or at a practitioner level. ([Malpractice Data](https://github.com/WiMLDS/get_better_with_data/wiki/National-Healthcare-Practitioner-Malpractice-Data))
+22. Does Medicare always pay a standard amount? Compare AVERAGE_MEDICARE_ALLOWED_AMT, AVERAGE_MEDICARE_PAYMENT_AMT and AVERAGE_SUBMITTED_CHRG_AMT and figure out if submitted amount is relevant. ([Medicare Provider Utilization and Payment Data](https://github.com/WiMLDS/get_better_with_data/wiki/Medicare-Provider-Utilization-and-Payment-Data))
+23. What are the most expensive procedures, both per procedure and also total cost to Medicare? ([Medicare Provider Utilization and Payment Data](https://github.com/WiMLDS/get_better_with_data/wiki/Medicare-Provider-Utilization-and-Payment-Data))
+24. How much does charged amount vary by state? ([Medicare Provider Utilization and Payment Data](https://github.com/WiMLDS/get_better_with_data/wiki/Medicare-Provider-Utilization-and-Payment-Data))
+25. Which states have the biggest Medicare expenses relative to population? (Hint: Florida and Arizona) ([Medicare Provider Utilization and Payment Data](https://github.com/WiMLDS/get_better_with_data/wiki/Medicare-Provider-Utilization-and-Payment-Data))
+26. Can we link Medicare data to other demographic information, like number of people 65+ in each state? ([Medicare Provider Utilization and Payment Data](https://github.com/WiMLDS/get_better_with_data/wiki/Medicare-Provider-Utilization-and-Payment-Data))
 
 # Model the Mess
 1. What diseases have good media coverage and why? Find important words from the abstract and use the MeSH terms as features to build a prediction model of newsworthiness. Try to link diseases that have a good coverage in the media (e.g., in the top 50-100 most predictive features) to the healthcare cost. The article considers articles from September 2012 to present, so you could look at the results from a different time period(s) and compare. Are there trends with time? ([Elhadad](https://github.com/WiMLDS/get_better_with_data/wiki/Elhadad))
 2. What features are predictive of the average medicare payment? ([Chronic Conditions](https://github.com/WiMLDS/get_better_with_data/wiki/Chronic-Conditions))
+3. Can you identify outliers in Medicare data? ([Medicare Provider Utilization and Payment Data](https://github.com/WiMLDS/get_better_with_data/wiki/Medicare-Provider-Utilization-and-Payment-Data))
 
 # Clean the Clutter
 1. Separate the CMS Open Payments data into two tables: one for recipients that are physicians and one for recipients that are teaching hospitals. ([CMS Open Payments](https://github.com/WiMLDS/get_better_with_data/wiki/CMS-Open-Payments))
