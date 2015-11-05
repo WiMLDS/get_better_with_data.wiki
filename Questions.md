@@ -4,7 +4,7 @@ In parenthesis, we've provided a link to a suggested dataset that you can use to
 
 # Describe the Disorder and Model the Mess
 1. Which companies made the most payments? ([CMS Open Payments](https://github.com/WiMLDS/get_better_with_data/wiki/CMS-Open-Payments))
-2. Which physicians received the most and why? Payment outliers? What is driving the payments? Note: one physician can bill under another and outliers may be misleading; take a look at middle of distribution in addition to outliers
+2. Which physicians received the most and why? Payment outliers? What is driving the payments? Note: one physician can bill under another and outliers may be misleading; take a look at middle of distribution in addition to outliers. ([CMS Open Payments](https://github.com/WiMLDS/get_better_with_data/wiki/CMS-Open-Payments))
 3. Which states received the most? ([CMS Open Payments](https://github.com/WiMLDS/get_better_with_data/wiki/CMS-Open-Payments)) 
 4. Total amount paid by type of physician. ([CMS Open Payments](https://github.com/WiMLDS/get_better_with_data/wiki/CMS-Open-Payments)) 
 5. How much ownership do physicians have in Manu/GPOs? ([CMS Open Payments](https://github.com/WiMLDS/get_better_with_data/wiki/CMS-Open-Payments)) 
