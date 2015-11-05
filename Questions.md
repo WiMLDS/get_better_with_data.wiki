@@ -11,12 +11,11 @@ Note: one physician can bill under another and outliers may be misleading; take 
 5. How much ownership do physicians have in Manu/GPOs? ([CMS Open Payments](https://github.com/WiMLDS/get_better_with_data/wiki/CMS-Open-Payments)) 
 6. What dollar amount was disputed? Are any physicians/hospitals more likely to dispute than others? ([CMS Open Payments](https://github.com/WiMLDS/get_better_with_data/wiki/CMS-Open-Payments)) 
 7. What is the dollar amount of payments made through third parties? Are any physicians/hospitals more likely to pay through 3rd parties than others? ([CMS Open Payments](https://github.com/WiMLDS/get_better_with_data/wiki/CMS-Open-Payments))
-
-Which are the most costly chronic conditions, in terms of total dollar amount (avg payment * bene count) and aggregated by chronic condition?
-Are there any conditions and age group combinations that are expensive to treat?
-How do Part A and B differ?
-How do Part A and B interact?
-How much did payments increase from 2008 to 2010?
+8. Which are the most costly chronic conditions, in terms of total dollar amount (avg payment x bene count) and aggregated by chronic condition? ([Chronic Conditions](https://github.com/WiMLDS/get_better_with_data/wiki/Chronic-Conditions))
+9. Are there any conditions and age group combinations that are expensive to treat? ([Chronic Conditions](https://github.com/WiMLDS/get_better_with_data/wiki/Chronic-Conditions))
+10. How do Part A and B differ? ([Chronic Conditions](https://github.com/WiMLDS/get_better_with_data/wiki/Chronic-Conditions))
+11. How do Part A and B interact? ([Chronic Conditions](https://github.com/WiMLDS/get_better_with_data/wiki/Chronic-Conditions))
+12. How much did payments increase from 2008 to 2010? ([Chronic Conditions](https://github.com/WiMLDS/get_better_with_data/wiki/Chronic-Conditions))
 
 
 # Model the Mess
