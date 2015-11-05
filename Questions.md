@@ -4,13 +4,14 @@ In parenthesis, we've provided a link to a suggested dataset that you can use to
 
 # Describe the Disorder and Model the Mess
 1. Which companies made the most payments? ([CMS Open Payments](https://github.com/WiMLDS/get_better_with_data/wiki/CMS-Open-Payments))
-2. Which physicians received the most and why? Payment outliers? What is driving the payments? Note: one physician can bill under another and outliers may be misleading; take a look at middle of distribution in addition to outliers. ([CMS Open Payments](https://github.com/WiMLDS/get_better_with_data/wiki/CMS-Open-Payments))
-3. Which states received the most? ([CMS Open Payments](https://github.com/WiMLDS/get_better_with_data/wiki/CMS-Open-Payments)) 
-4. Total amount paid by type of physician. ([CMS Open Payments](https://github.com/WiMLDS/get_better_with_data/wiki/CMS-Open-Payments)) 
+2. Which physicians received the most payments and why? Are there payment outliers? What drives the payments?
+Note: one physician can bill under another and outliers may be misleading; take a look at middle of distribution in addition to outliers. ([CMS Open Payments](https://github.com/WiMLDS/get_better_with_data/wiki/CMS-Open-Payments))
+3. Which states received the most payments? ([CMS Open Payments](https://github.com/WiMLDS/get_better_with_data/wiki/CMS-Open-Payments)) 
+4. What is the total amount of payments by type of physician. ([CMS Open Payments](https://github.com/WiMLDS/get_better_with_data/wiki/CMS-Open-Payments)) 
 5. How much ownership do physicians have in Manu/GPOs? ([CMS Open Payments](https://github.com/WiMLDS/get_better_with_data/wiki/CMS-Open-Payments)) 
-6. How much dollar amount was disputed? Are any physicians/hospitals more likely to dispute than others? Perhaps get a modeling question out of this analysis. ([CMS Open Payments](https://github.com/WiMLDS/get_better_with_data/wiki/CMS-Open-Payments)) 
-7. Dollar amount of payments made through third parties. Are any physicians/hospitals more likely to pay through 3rd parties than others? ([CMS Open Payments](https://github.com/WiMLDS/get_better_with_data/wiki/CMS-Open-Payments)) 
+6. What dollar amount was disputed? Are any physicians/hospitals more likely to dispute than others? ([CMS Open Payments](https://github.com/WiMLDS/get_better_with_data/wiki/CMS-Open-Payments)) 
+7. What is the dollar amount of payments made through third parties? Are any physicians/hospitals more likely to pay through 3rd parties than others? ([CMS Open Payments](https://github.com/WiMLDS/get_better_with_data/wiki/CMS-Open-Payments)) 
 
 # Clean the Clutter
-1. There really should be two tables, one for recipients that are physicians and one for recipients that are teaching hospitals. ([CMS Open Payments](https://github.com/WiMLDS/get_better_with_data/wiki/CMS-Open-Payments))
-2. Properly normalize the data, create separate tables for physician info, manu/GPO info, hospital info and pure transaction information. ([CMS Open Payments](https://github.com/WiMLDS/get_better_with_data/wiki/CMS-Open-Payments))
+1. Separate the CMS Open Payments data into two tables: one for recipients that are physicians and one for recipients that are teaching hospitals. ([CMS Open Payments](https://github.com/WiMLDS/get_better_with_data/wiki/CMS-Open-Payments))
+2. Properly normalize the data, create separate tables for physician info, Manu/GPO info, hospital info and pure transaction information. ([CMS Open Payments](https://github.com/WiMLDS/get_better_with_data/wiki/CMS-Open-Payments))
